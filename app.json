@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Eat-n-Split",
+    "slug": "eat-n-split",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#f6f1e5"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
