@@ -1,0 +1,12 @@
+{
+  "name": "library-borrowing-system",
+  "version": "1.0.0",
+  "description": "CS450 Week 10 - Unit tests for library book borrowing",
+  "main": "src/canBorrowBook.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
